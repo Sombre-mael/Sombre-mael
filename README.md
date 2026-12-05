@@ -13,7 +13,7 @@ organiser ses révisions ou faciliter une livraison dans la ville.
 
 <br />
 
-`4 ans d'expérience` · `15+ projets réalisés` · `14 technologies utilisées`
+`4 ans d'expérience` · `20+ projets réalisés` · `14 technologies utilisées`
 
 </div>
 
@@ -31,9 +31,11 @@ organiser ses révisions ou faciliter une livraison dans la ville.
 
 ## À propos
 
-Je ne vois pas le développement comme une simple succession de fonctionnalités.
+J’étudie l’informatique à l’Université de Lubumbashi. Je développe des applications web et mobiles, de l’interface à la base de données. J’aime comprendre comment les gens travaillent avant de décider ce qu’il faut construire.
 
-J’aime partir d’un besoin réel, comprendre son contexte, simplifier le problème puis construire une solution claire, maintenable et capable d’évoluer.
+En présentant **ELIMU** à une école de Lubumbashi, j’ai vu que le premier besoin n’était pas d’ajouter une application : c’était d’aider l’équipe à passer du papier au numérique. Cette rencontre a changé ma façon de présenter le projet. Avant de proposer un abonnement, je commence par l’accompagnement dont l’école a besoin.
+
+Je transmets aussi ce que j’apprends. J’encadre des développeurs au sein d’un club et je prépare des ateliers pratiques sur l’IA, pensés pour des participants qui travaillent sur smartphone. Ce qui m’intéresse, c’est qu’ils repartent avec quelque chose qu’ils savent refaire eux-mêmes.
 
 Mon travail se situe généralement à l’intersection de quatre dimensions :
 
