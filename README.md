@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=22&duration=2800&pause=900&color=1F6FEB&center=true&vCenter=true&width=720&lines=D%C3%A9veloppeur+produit+%26+full-stack;Web+%7C+Mobile+%7C+Architecture+%7C+Produit;Workflows+agentiques+avec+Codex;Construire+utile%2C+fiable+et+pr%C3%AAt+%C3%A0+%C3%A9voluer" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=22&duration=2800&pause=900&color=1F6FEB&center=true&vCenter=true&width=720&lines=D%C3%A9veloppeur+produit+%26+full-stack;Web+%7C+Mobile+%7C+Architecture+%7C+Produit;D%C3%A9veloppement+assist%C3%A9+par+l%E2%80%99IA;Construire+utile%2C+fiable+et+pr%C3%AAt+%C3%A0+%C3%A9voluer" alt="Typing SVG" />
 
 <br />
 
@@ -90,7 +90,7 @@ AI            Utiliser l'intelligence artificielle comme accélérateur d'ingén
 
 <img src="https://img.shields.io/badge/Git-111827?style=for-the-badge&logo=git&logoColor=F05032" />
 <img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/Codex-111827?style=for-the-badge&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/Assistants%20IA-111827?style=for-the-badge" />
 
 </div>
 
@@ -162,7 +162,7 @@ flowchart LR
     F --> G[Validation humaine]
     G --> H[Itération]
 
-    AI[Codex / AI] -. Analyse .-> B
+    AI[Assistants IA] -. Analyse .-> B
     AI -. Assistance .-> C
     AI -. Implémentation .-> D
     AI -. Debug .-> E
