@@ -23,9 +23,9 @@ organiser ses révisions ou faciliter une livraison dans la ville.
 
 | Projet | Ce que j’y construis |
 | --- | --- |
-| **[Présence Plus](https://github.com/Sombre-mael/presence_plus)** | Je co-développe un outil de suivi des présences académiques. Les enseignants lancent une séance et les étudiants pointent par QR ou code. Un double pointage ne crée pas de doublon, et corriger une présence clôturée laisse une trace. |
-| **[Study Quest](https://github.com/Sombre-mael/study-quest)** | Je transforme des objectifs et des révisions en quêtes jouables : cartes, épreuves et personnage qui évolue. L’application fonctionne hors ligne et permet d’exporter sa progression sans compte. |
-| **[Mr Delivery](https://github.com/Sombre-mael/Mr-Delivery)** | J’ai développé un parcours mobile pour préparer une demande de livraison à Lubumbashi, la confirmer sur WhatsApp et suivre le colis avec un code. |
+| **[Présence Plus](https://github.com/Sombre-mael/presence_plus)** | Je co-développe un outil de suivi des présences académiques. Les enseignants lancent une séance et les étudiants pointent par QR ou code. Un double pointage ne crée pas de doublon, et corriger une présence clôturée laisse une trace. [Voir la présentation](https://presence-plus-one.vercel.app/#workflow) |
+| **[Study Quest](https://github.com/Sombre-mael/study-quest)** | Je transforme des objectifs et des révisions en quêtes jouables : cartes, épreuves et personnage qui évolue. L’application fonctionne hors ligne et permet d’exporter sa progression sans compte. [Essayer Study Quest](https://study-quest-bay.vercel.app/) |
+| **[Mr Delivery](https://github.com/Sombre-mael/Mr-Delivery)** | J’ai développé un parcours mobile pour préparer une demande de livraison à Lubumbashi, la confirmer sur WhatsApp et suivre le colis avec un code. [Voir le site](https://mr-delivery-nine.vercel.app/) |
 
 ---
 
