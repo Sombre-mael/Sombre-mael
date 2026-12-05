@@ -29,6 +29,23 @@ organiser ses révisions ou faciliter une livraison dans la ville.
 
 ---
 
+<details>
+<summary>Voir trois captures des interfaces</summary>
+
+**Présence Plus · aperçu public des résultats.** Les chiffres affichés font partie de la démonstration.
+
+<img width="760" alt="Présence Plus : exemple de vue agrégée des résultats de présence" src="https://github.com/user-attachments/assets/e5991879-c503-4726-8e69-9e7e599ab281" />
+
+**Study Quest · une quête en cours**, créée pour la démonstration.
+
+<img width="760" alt="Study Quest : objectif, prochaine action et progression du personnage" src="https://github.com/user-attachments/assets/68f40a68-60b0-466a-b3d6-87b7d5011e67" />
+
+**Mr Delivery · préparation d’une demande**, avant confirmation sur WhatsApp.
+
+<img width="760" alt="Mr Delivery : l’assistant de demande et les options de livraison" src="https://github.com/user-attachments/assets/2909286b-458f-42cc-b502-46656d3e9400" />
+
+</details>
+
 ## À propos
 
 J’étudie l’informatique à l’Université de Lubumbashi. Je développe des applications web et mobiles, de l’interface à la base de données. J’aime comprendre comment les gens travaillent avant de décider ce qu’il faut construire.
@@ -125,6 +142,12 @@ Explorer comment l'IA peut augmenter les capacités d'un développeur sans rempl
 </tr>
 </table>
 
+### Trois choix techniques, et pourquoi
+
+- **Présence Plus :** un deuxième pointage ne crée pas une deuxième présence. Après la clôture d’une séance, une correction doit être motivée et rester visible dans l’historique.
+- **Study Quest :** les données restent dans le navigateur pour que l’application fonctionne sans compte et hors ligne. Le compromis : pas de synchronisation automatique entre appareils. L’export et l’import JSON permettent de reprendre sa progression ailleurs.
+- **Mr Delivery :** WhatsApp reste le canal de confirmation. L’application prépare la demande et sépare le suivi public, accessible par code, de la gestion interne des livraisons.
+
 ## Engineering × AI
 
 Je considère l'IA comme une couche supplémentaire dans mon environnement d'ingénierie : elle accélère l'analyse, l'implémentation et la vérification, mais ne remplace pas la décision technique.
@@ -170,13 +193,17 @@ flowchart LR
 
 ## Collaboration
 
-Je peux intervenir sur un produit existant ou accompagner la construction d’une première version exploitable.
+Je peux t’aider à **lancer un prototype web ou mobile**, ou à **améliorer un parcours qui bloque** sur un produit existant : une réservation, une commande ou un suivi. Si tu m’écris, dis-moi à qui s’adresse le produit et ce qui coince aujourd’hui. [Parlons de ton projet](mailto:sombremael@gmail.com).
 
 `Produit web full-stack` · `React Native` · `Prototype produit` · `Workflow agentique` · `Renfort technique`
 
 Je travaille volontiers avec des développeurs, designers ou porteurs de projet lorsque l’objectif est de transformer une idée en produit clair, crédible et maintenable.
 
 ---
+
+## In English
+
+I’m Maël, a web and mobile product developer based in Lubumbashi, DR Congo. I build tools for real workflows: taking attendance in a classroom, turning personal goals into playable quests, or organizing a local delivery. I’m open to collaborating on early prototypes and improving existing products. [Get in touch by email](mailto:sombremael@gmail.com).
 
 ## GitHub activity
 
