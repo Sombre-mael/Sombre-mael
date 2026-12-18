@@ -19,6 +19,8 @@ organiser ses révisions ou faciliter une livraison dans la ville.
 
 ---
 
+[Projets](#trois-projets-à-découvrir) · [Cas concrets](#du-terrain-au-produit) · [Contact](#collaboration)
+
 ## Trois projets à découvrir
 
 | Projet | Ce que j’y construis |
@@ -207,31 +209,35 @@ Je travaille volontiers avec des développeurs, designers ou porteurs de projet 
 
 I’m Maël, a web and mobile product developer based in Lubumbashi, DR Congo. I build tools for real workflows: taking attendance in a classroom, turning personal goals into playable quests, or organizing a local delivery. I’m open to collaborating on early prototypes and improving existing products. [Get in touch by email](mailto:sombremael@gmail.com).
 
-## GitHub activity
+## Du terrain au produit
 
-<div align="center">
+Une décision d’interface a de la valeur quand elle simplifie une action réelle.
 
-</div>
+[![Mr Delivery : préparer la demande dans l’application, confirmer sur WhatsApp, suivre le colis par code.](./assets/parcours-mr-delivery.svg)](https://mr-delivery-nine.vercel.app/)
 
-[![Activité GitHub : 214 contributions affichées sur 12 semaines, du 26 septembre au 18 décembre 2026.](./assets/activite-github.svg)](https://github.com/Sombre-mael?tab=overview#js-contribution-activity-description)
+<details>
+<summary><strong>Mr Delivery — pourquoi garder WhatsApp ?</strong></summary>
 
-[Aperçu daté · Voir l’activité à jour sur GitHub](https://github.com/Sombre-mael?tab=overview#js-contribution-activity-description)
+Le parcours sépare la préparation de la demande, la confirmation et le suivi. L’application structure la demande ; WhatsApp reste le canal de confirmation. Le code ouvre le suivi du colis sans donner accès à la gestion interne.
 
-<div align="center">
+[Essayer le parcours](https://mr-delivery-nine.vercel.app/) · [Voir le dépôt](https://github.com/Sombre-mael/Mr-Delivery)
+</details>
 
-<br />
-<br />
+<details>
+<summary><strong>Présence Plus — que se passe-t-il si un étudiant pointe deux fois ?</strong></summary>
 
-<img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Sombre-mael&theme=github_dark" alt="GitHub Profile Details" />
+Le deuxième pointage ne doit pas créer une deuxième présence. Et si une présence est corrigée après la clôture, la correction reste visible dans l’historique. Le système doit rester fiable même quand un geste est répété ou qu’une erreur doit être corrigée.
 
-<br />
-<br />
+[Voir le fonctionnement](https://presence-plus-one.vercel.app/#workflow) · [Voir le dépôt](https://github.com/Sombre-mael/presence_plus)
+</details>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Sombre-mael&theme=github_dark" alt="Repositories per Language" />
+<details>
+<summary><strong>Study Quest — que devient la progression sans connexion ?</strong></summary>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Sombre-mael&theme=github_dark" alt="Most Used Commit Language" />
+Les données sont conservées dans le navigateur pour que l’on puisse continuer sans compte et hors ligne. L’export JSON permet de transférer sa progression ; ce n’est pas une synchronisation automatique entre deux appareils.
 
-</div>
+[Essayer l’application](https://study-quest-bay.vercel.app/) · [Voir le dépôt](https://github.com/Sombre-mael/study-quest)
+</details>
 
 ---
 
