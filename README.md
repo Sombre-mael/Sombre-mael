@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=22&duration=2800&pause=900&color=1F6FEB&center=true&vCenter=true&width=720&lines=D%C3%A9veloppeur+produit+%26+full-stack;Web+%7C+Mobile+%7C+Architecture+%7C+Produit;D%C3%A9veloppement+assist%C3%A9+par+l%E2%80%99IA;Construire+utile%2C+fiable+et+pr%C3%AAt+%C3%A0+%C3%A9voluer" alt="Typing SVG" />
+<img width="860" src="./assets/terrain-code.svg" alt="Maël Kahilu : du terrain au code, depuis Lubumbashi." />
 
 <br />
 
@@ -211,7 +211,13 @@ I’m Maël, a web and mobile product developer based in Lubumbashi, DR Congo. I
 
 <div align="center">
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Sombre-mael&theme=github-dark&hide_border=true&area=true&custom_title=Contribution%20Activity" alt="GitHub Contribution Activity" />
+</div>
+
+[![Activité GitHub : 214 contributions affichées sur 12 semaines, du 26 septembre au 18 décembre 2026.](./assets/activite-github.svg)](https://github.com/Sombre-mael?tab=overview#js-contribution-activity-description)
+
+[Aperçu daté · Voir l’activité à jour sur GitHub](https://github.com/Sombre-mael?tab=overview#js-contribution-activity-description)
+
+<div align="center">
 
 <br />
 <br />
