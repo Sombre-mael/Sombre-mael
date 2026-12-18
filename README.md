@@ -8,7 +8,7 @@
 
 | Projet | Ce qu’on peut examiner |
 | --- | --- |
-| **[Safi City](https://github.com/Sombre-mael/saficity-hlsi/tree/safi-city/reorganisation)** · React/Vite, Expo, FastAPI, PostgreSQL | Le [web et le mobile](https://github.com/Sombre-mael/saficity-hlsi/tree/safi-city/reorganisation/frontend) utilisent le même contrat d’API. Le [backend](https://github.com/Sombre-mael/saficity-hlsi/tree/safi-city/reorganisation/backend) sépare les règles de suivi des signalements, la persistance et les routes HTTP. Le frontend inclut un mode démo avec des données fictives. |
+| **[Safi City](https://github.com/Sombre-mael/saficity-hlsi/tree/safi-city/reorganisation)** · React/Vite, Expo, FastAPI, PostgreSQL | Le [web et le mobile](https://github.com/Sombre-mael/saficity-hlsi/tree/safi-city/reorganisation/frontend) utilisent le même contrat d’API. Le [backend](https://github.com/Sombre-mael/saficity-hlsi/tree/safi-city/reorganisation/backend) sépare les règles de suivi des signalements, la persistance et les routes HTTP. Le frontend inclut un mode démo avec des données fictives. [Vérifications web et PostgreSQL](https://github.com/Sombre-mael/saficity-hlsi/pull/2). |
 | **[Présence Plus](https://github.com/Sombre-mael/presence_plus)** · Suivi académique | Je co-développe un parcours où un enseignant ouvre une séance et les étudiants pointent par QR ou code. Un second pointage ne crée pas de doublon ; une correction après clôture reste traçable. |
 | **[Study Quest](https://github.com/Sombre-mael/study-quest)** · Application web hors ligne | Je transforme des objectifs personnels en quêtes. L’application conserve la progression localement ; l’export JSON permet de reprendre ses données sur un autre appareil. |
 
