@@ -1,34 +1,269 @@
 # Maël Kahilu
 
-**Développeur web et mobile à Lubumbashi, RDC.** Étudiant en informatique à l’Université de Lubumbashi. Je construis des outils pour des usages concrets : prendre les présences en classe, suivre un signalement dans la ville ou aider quelqu’un à continuer un objectif sans connexion.
+<div align="center">
 
-[Portfolio](https://maeldev.qzz.io/) · [Contact](mailto:sombremael@gmail.com)
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=22&duration=2800&pause=900&color=1F6FEB&center=true&vCenter=true&width=720&lines=D%C3%A9veloppeur+produit+%26+full-stack;Web+%7C+Mobile+%7C+Architecture+%7C+Produit;D%C3%A9veloppement+assist%C3%A9+par+l%E2%80%99IA;Construire+utile%2C+fiable+et+pr%C3%AAt+%C3%A0+%C3%A9voluer" alt="Typing SVG" />
 
-## Projets à explorer
+<br />
 
-| Projet | Ce qu’on peut examiner |
+**Développeur produit web et mobile à Lubumbashi, RDC**
+
+Je construis des outils à partir de problèmes concrets : suivre les présences en cours,
+organiser ses révisions ou faciliter une livraison dans la ville.
+
+<br />
+
+`4 ans d'expérience` · `20+ projets réalisés` · `14 technologies utilisées`
+
+</div>
+
+---
+
+## Trois projets à découvrir
+
+| Projet | Ce que j’y construis |
 | --- | --- |
-| **[Safi City](https://github.com/Sombre-mael/saficity-hlsi/tree/safi-city/reorganisation)** · React/Vite, Expo, FastAPI, PostgreSQL | Le [web et le mobile](https://github.com/Sombre-mael/saficity-hlsi/tree/safi-city/reorganisation/frontend) utilisent le même contrat d’API. Le [backend](https://github.com/Sombre-mael/saficity-hlsi/tree/safi-city/reorganisation/backend) sépare les règles de suivi des signalements, la persistance et les routes HTTP. Le frontend inclut un mode démo avec des données fictives. [Vérifications web et PostgreSQL](https://github.com/Sombre-mael/saficity-hlsi/pull/2). |
-| **[Présence Plus](https://github.com/Sombre-mael/presence_plus)** · Suivi académique | Je co-développe un parcours où un enseignant ouvre une séance et les étudiants pointent par QR ou code. Un second pointage ne crée pas de doublon ; une correction après clôture reste traçable. |
-| **[Study Quest](https://github.com/Sombre-mael/study-quest)** · Application web hors ligne | Je transforme des objectifs personnels en quêtes. L’application conserve la progression localement ; l’export JSON permet de reprendre ses données sur un autre appareil. |
+| **[Présence Plus](https://github.com/Sombre-mael/presence_plus)** | Je co-développe un outil de suivi des présences académiques. Les enseignants lancent une séance et les étudiants pointent par QR ou code. Un double pointage ne crée pas de doublon, et corriger une présence clôturée laisse une trace. [Voir la présentation](https://presence-plus-one.vercel.app/#workflow) |
+| **[Study Quest](https://github.com/Sombre-mael/study-quest)** | Je transforme des objectifs et des révisions en quêtes jouables : cartes, épreuves et personnage qui évolue. L’application fonctionne hors ligne et permet d’exporter sa progression sans compte. [Essayer Study Quest](https://study-quest-bay.vercel.app/) |
+| **[Mr Delivery](https://github.com/Sombre-mael/Mr-Delivery)** | J’ai développé un parcours mobile pour préparer une demande de livraison à Lubumbashi, la confirmer sur WhatsApp et suivre le colis avec un code. [Voir le site](https://mr-delivery-nine.vercel.app/) |
 
-Autre réalisation : [Mr Delivery](https://github.com/Sombre-mael/Mr-Delivery), un parcours mobile qui prépare une demande de livraison et conserve WhatsApp pour la confirmation.
-
-## Comment je travaille
-
-Quand j’ai présenté ELIMU à une école de Lubumbashi, j’ai compris que le premier besoin n’était pas une nouvelle application : c’était de passer du papier au numérique sans compliquer le travail de l’équipe. Depuis, je commence par le parcours réel avant de choisir ce qui mérite d’être développé.
-
-J’encadre aussi des développeurs en club et j’anime des ateliers pratiques sur l’IA. J’utilise les assistants de code pour explorer et vérifier plus vite, mais je veux pouvoir expliquer les choix, les tests et les limites de ce qui est livré.
-
-**Outils que j’utilise :** TypeScript, React, Next.js, React Native/Expo, FastAPI, PostgreSQL, Git et pnpm.
-
-## Collaborer
-
-Je suis ouvert aux missions web ou mobiles et aux contributions open source autour de TypeScript, Expo et PostgreSQL. Si tu as un parcours à améliorer, dis-moi qui l’utilise et à quel moment ça coince : [écris-moi](mailto:sombremael@gmail.com).
+---
 
 <details>
-<summary>In English</summary>
+<summary>Voir trois captures des interfaces</summary>
 
-I’m Maël, a web and mobile developer in Lubumbashi, DR Congo. I build tools for everyday workflows, from classroom attendance to local reporting and offline goal tracking. I’m open to web/mobile collaboration and open-source contributions. [Portfolio](https://maeldev.qzz.io/).
+**Présence Plus · aperçu public des résultats.** Les chiffres affichés font partie de la démonstration.
+
+<img width="760" alt="Présence Plus : exemple de vue agrégée des résultats de présence" src="https://github.com/user-attachments/assets/e5991879-c503-4726-8e69-9e7e599ab281" />
+
+**Study Quest · une quête en cours**, créée pour la démonstration.
+
+<img width="760" alt="Study Quest : objectif, prochaine action et progression du personnage" src="https://github.com/user-attachments/assets/68f40a68-60b0-466a-b3d6-87b7d5011e67" />
+
+**Mr Delivery · préparation d’une demande**, avant confirmation sur WhatsApp.
+
+<img width="760" alt="Mr Delivery : l’assistant de demande et les options de livraison" src="https://github.com/user-attachments/assets/2909286b-458f-42cc-b502-46656d3e9400" />
 
 </details>
+
+**À suivre : [Safi City](https://github.com/Sombre-mael/saficity-hlsi/tree/safi-city/reorganisation).** Le web et l’app Expo utilisent le même contrat FastAPI. Les [vérifications documentées dans la PR](https://github.com/Sombre-mael/saficity-hlsi/pull/2) couvrent le build web et 49 tests locaux, dont 13 sur PostgreSQL.
+
+## À propos
+
+J’étudie l’informatique à l’Université de Lubumbashi. Je développe des applications web et mobiles, de l’interface à la base de données. J’aime comprendre comment les gens travaillent avant de décider ce qu’il faut construire.
+
+En présentant **ELIMU** à une école de Lubumbashi, j’ai vu que le premier besoin n’était pas d’ajouter une application : c’était d’aider l’équipe à passer du papier au numérique. Cette rencontre a changé ma façon de présenter le projet. Avant de proposer un abonnement, je commence par l’accompagnement dont l’école a besoin.
+
+Je transmets aussi ce que j’apprends. J’encadre des développeurs au sein d’un club et je prépare des ateliers pratiques sur l’IA, pensés pour des participants qui travaillent sur smartphone. Ce qui m’intéresse, c’est qu’ils repartent avec quelque chose qu’ils savent refaire eux-mêmes.
+
+Mon travail se situe généralement à l’intersection de quatre dimensions :
+
+```txt
+PRODUCT       Comprendre le besoin et définir ce qui mérite réellement d'être construit.
+ENGINEERING   Transformer cette vision en architecture et en code fiables.
+EXPERIENCE    Garder l'interface lisible, cohérente et agréable à utiliser.
+AI            Utiliser l'intelligence artificielle comme accélérateur d'ingénierie.
+```
+
+---
+
+## Stack
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/TypeScript-1F2937?style=for-the-badge&logo=typescript&logoColor=3178C6" />
+<img src="https://img.shields.io/badge/JavaScript-1F2937?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
+
+<br />
+
+<img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8" />
+
+<br />
+
+<img src="https://img.shields.io/badge/PostgreSQL-111827?style=for-the-badge&logo=postgresql&logoColor=4169E1" />
+<img src="https://img.shields.io/badge/Supabase-0F172A?style=for-the-badge&logo=supabase&logoColor=3ECF8E" />
+<img src="https://img.shields.io/badge/Laravel-1F2937?style=for-the-badge&logo=laravel&logoColor=FF2D20" />
+
+<br />
+
+<img src="https://img.shields.io/badge/Git-111827?style=for-the-badge&logo=git&logoColor=F05032" />
+<img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/Assistants%20IA-111827?style=for-the-badge" />
+
+</div>
+
+---
+
+## Ce sur quoi je me concentre
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### BUILD
+
+**Web full-stack · Mobile · SaaS · Outils métier**
+
+Transformer un besoin en produit utilisable, avec une attention particulière portée à la structure, à l'interface et à l'évolution du produit.
+
+</td>
+<td width="50%" valign="top">
+
+### THINK
+
+**Produit · UX · Architecture · Business**
+
+Comprendre ce qui mérite réellement d'être construit avant de choisir comment le construire.
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### SHARPEN
+
+**Next.js · TypeScript · Backend · PostgreSQL · Security**
+
+Approfondir mon ingénierie pour construire des systèmes plus fiables, maintenables et proches de la production.
+
+</td>
+<td width="50%" valign="top">
+
+### EXPLORE
+
+**Agentic Engineering · Automatisation · IA**
+
+Explorer comment l'IA peut augmenter les capacités d'un développeur sans remplacer sa responsabilité technique.
+
+</td>
+</tr>
+</table>
+
+### Trois choix techniques, et pourquoi
+
+- **Présence Plus :** un deuxième pointage ne crée pas une deuxième présence. Après la clôture d’une séance, une correction doit être motivée et rester visible dans l’historique.
+- **Study Quest :** les données restent dans le navigateur pour que l’application fonctionne sans compte et hors ligne. Le compromis : pas de synchronisation automatique entre appareils. L’export et l’import JSON permettent de reprendre sa progression ailleurs.
+- **Mr Delivery :** WhatsApp reste le canal de confirmation. L’application prépare la demande et sépare le suivi public, accessible par code, de la gestion interne des livraisons.
+
+## Engineering × AI
+
+Je considère l'IA comme une couche supplémentaire dans mon environnement d'ingénierie : elle accélère l'analyse, l'implémentation et la vérification, mais ne remplace pas la décision technique.
+
+```mermaid
+flowchart LR
+    A[Besoin] --> B[Cadrage produit]
+    B --> C[Architecture]
+    C --> D[Implémentation]
+    D --> E[Tests & Debug]
+    E --> F[Code Review]
+    F --> G[Validation humaine]
+    G --> H[Itération]
+
+    AI[Assistants IA] -. Analyse .-> B
+    AI -. Assistance .-> C
+    AI -. Implémentation .-> D
+    AI -. Debug .-> E
+    AI -. Review .-> F
+
+    G -->|Décision finale| D
+```
+
+<table>
+<tr>
+<td align="center"><strong>AI</strong><br/><sub>Analyse · Génération · Review · Debug</sub></td>
+<td align="center">→</td>
+<td align="center"><strong>Developer</strong><br/><sub>Architecture · Décisions · Validation</sub></td>
+<td align="center">→</td>
+<td align="center"><strong>Product</strong><br/><sub>Fiable · Utile · Maintenable</sub></td>
+</tr>
+</table>
+
+## Manière de travailler
+
+|  | Principe | Application |
+|---|---|---|
+| `01` | **Clarté avant complexité** | Une solution compréhensible vaut mieux qu'une architecture impressionnante mais inutile. |
+| `02` | **Structure avant accumulation** | Chaque nouvelle fonctionnalité doit avoir une place logique dans le produit. |
+| `03` | **Usage avant fonctionnalité** | Je construis à partir du besoin utilisateur, pas à partir d'une liste de features. |
+| `04` | **Fiabilité avant vitesse apparente** | Tests, validation et maintenabilité font partie du développement. |
+| `05` | **Évolution plutôt que réécriture** | Une bonne base doit pouvoir grandir sans être reconstruite en permanence. |
+
+## Collaboration
+
+Je peux t’aider à **lancer un prototype web ou mobile**, ou à **améliorer un parcours qui bloque** sur un produit existant : une réservation, une commande ou un suivi. Si tu m’écris, dis-moi à qui s’adresse le produit et ce qui coince aujourd’hui. [Parlons de ton projet](mailto:sombremael@gmail.com).
+
+`Produit web full-stack` · `React Native` · `Prototype produit` · `Workflow agentique` · `Renfort technique`
+
+Je travaille volontiers avec des développeurs, designers ou porteurs de projet lorsque l’objectif est de transformer une idée en produit clair, crédible et maintenable.
+
+---
+
+## In English
+
+I’m Maël, a web and mobile product developer based in Lubumbashi, DR Congo. I build tools for real workflows: taking attendance in a classroom, turning personal goals into playable quests, or organizing a local delivery. I’m open to collaborating on early prototypes and improving existing products. [Get in touch by email](mailto:sombremael@gmail.com).
+
+## GitHub activity
+
+<div align="center">
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Sombre-mael&theme=github-dark&hide_border=true&area=true&custom_title=Contribution%20Activity" alt="GitHub Contribution Activity" />
+
+<br />
+<br />
+
+<img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Sombre-mael&theme=github_dark" alt="GitHub Profile Details" />
+
+<br />
+<br />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Sombre-mael&theme=github_dark" alt="Repositories per Language" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Sombre-mael&theme=github_dark" alt="Most Used Commit Language" />
+
+</div>
+
+---
+
+<div align="center">
+
+### Ligne directrice
+
+**Comprendre avant de construire.**
+**Structurer avant d’ajouter.**
+**Améliorer avant de multiplier.**
+**Livrer utile avant de chercher l’impressionnant.**
+
+</div>
+
+---
+
+## Me retrouver
+
+<div align="center">
+
+<a href="https://maeldev.qzz.io/">
+  <img src="https://img.shields.io/badge/Portfolio-maeldev.qzz.io-1F6FEB?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+
+<a href="https://github.com/Sombre-mael">
+  <img src="https://img.shields.io/badge/GitHub-Sombre--mael-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="mailto:sombremael@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Me_contacter-1F2937?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+</div>
+
+<br />
+
+<div align="center">
+
+`Product` × `Engineering` × `AI`
+
+</div>
