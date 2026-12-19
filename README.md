@@ -225,6 +225,10 @@ I’m Maël, a web and mobile product developer based in Lubumbashi, DR Congo. I
   <img src="https://img.shields.io/badge/GitHub-Sombre--mael-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
+<a href="https://wa.me/243855439323">
+  <img src="https://img.shields.io/badge/WhatsApp-Me_contacter-1E7C46?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Me contacter sur WhatsApp" />
+</a>
+
 <a href="mailto:sombremael@gmail.com">
   <img src="https://img.shields.io/badge/Email-Me_contacter-1F2937?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
